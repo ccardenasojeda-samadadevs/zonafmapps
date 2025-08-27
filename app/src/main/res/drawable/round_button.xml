@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Color de fondo transparente -->
+    <solid android:color="@android:color/transparent" />
+
+    <!-- Borde del botón -->
+    <stroke
+        android:width="3dp"
+        android:color="@color/playGreen" /> <!-- color violeta ejemplo -->
+
+    <!-- Tamaño mínimo del botón -->
+    <size
+        android:width="80dp"
+        android:height="80dp" />
+
+</shape>

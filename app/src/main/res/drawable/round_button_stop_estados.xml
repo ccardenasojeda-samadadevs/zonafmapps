@@ -1,0 +1,42 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Estado deshabilitado -->
+    <item android:state_enabled="false">
+        <shape android:shape="oval">
+            <solid android:color="@color/grayDisabled"/> <!-- apagado -->
+            <stroke
+                android:width="3dp"
+                android:color="@color/grayDark"/>
+            <size
+                android:width="80dp"
+                android:height="80dp"/>
+        </shape>
+    </item>
+
+    <!-- Estado presionado -->
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <solid android:color="@color/stopOrangeDark"/> <!-- más oscuro al presionar -->
+            <stroke
+                android:width="3dp"
+                android:color="@color/stopOrangeDarker"/>
+            <size
+                android:width="80dp"
+                android:height="80dp"/>
+        </shape>
+    </item>
+
+    <!-- Estado normal -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/stopOrange"/>
+            <stroke
+                android:width="3dp"
+                android:color="@color/stopOrangeDark"/>
+            <size
+                android:width="80dp"
+                android:height="80dp"/>
+        </shape>
+    </item>
+
+</selector>

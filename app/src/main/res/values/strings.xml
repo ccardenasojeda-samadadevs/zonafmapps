@@ -1,0 +1,24 @@
+<resources>
+    <!--CREDENCIALES APPS-->
+    <string name="app_name">ZonaFM 90.3</string>
+    <string name="developer">Cristian Cardenas</string>
+    <string name="desarrollo">Desarrollado por: samadadevs@gmail.com</string>
+    <string name="version">Version 1.0.0</string>
+    <!--RADIO-->
+    <string name="btn_play">"▶"</string>
+    <string name="btn_pausa">"⏸"</string>
+    <string name="btn_stop">"■"</string>
+    <!--LOGIN-->
+    <string name="titulo_login">Ingrese Sesion</string>
+    <string name="lbl_usuario">Usuario</string>
+    <string name="txt_usuario">Ingrese Usuario</string>
+    <string name="lbl_password">Contraseña</string>
+    <string name="txt_password">Ingrese Contraseña</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="lbl_crear_cuenta">No tienes cuenta? Registrate</string>
+
+
+    <!--REGISTRO-->
+    <!--ELECCION-->
+    <!--MAS DATOS....-->
+</resources>

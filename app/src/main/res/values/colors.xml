@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#16659B</color>
+    <color name="playGreen">#4CAF50</color>
+    <color name="playGreenDark">#388E3C</color>
+    <color name="playGreenDarker">#024E05</color>
+    <color name="stopOrange">#FF9800</color>
+    <color name="stopOrangeDark">#F57C00</color>
+    <color name="stopOrangeDarker">#733D05</color>
+    <color name="grayDisabled">#FF9E9E9E</color>
+    <color name="grayDark">#FF757575</color>
+
+
+</resources>
